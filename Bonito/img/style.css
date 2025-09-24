@@ -1,0 +1,32 @@
+
+    body {
+      background: url('/img/fondo.png') no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+    }
+
+    .navbar {
+      background-color: rgba(0, 0, 0, 0.7);
+    }
+
+    .content-container {
+      background-color: rgba(0, 0, 0, 0.6);
+      border-radius: 15px;
+      padding: 2rem;
+      margin-top: 6rem;
+    }
+
+    a.nav-link, h1, h2, p, li {
+      color: white !important;
+    }
+
+    .profile-img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 1rem;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+    }
+
+    ul.nav-list li {
+      margin-bottom: 0.5rem;
+    }
